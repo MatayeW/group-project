@@ -8,7 +8,7 @@ import styles from "./LearnerAnnouncementPage.module.css";
 
 const LearnerAnnouncementPage = () => {
     const { theme, toggleTheme } = useTheme();
-    const { announcements, unreadCount, markAllAsRead } = useAnnouncements();
+    const { announcements, unreadCount, markAsRead, markAllAsRead, addReply } = useAnnouncements();
     const [query, setQuery] = useState("");
 
     // the search box filters the announcements on this page
@@ -57,7 +57,7 @@ const LearnerAnnouncementPage = () => {
                             <ul className={styles.list}>
                                 {visible.map((item) => (
                                     <li key={item.id}>
-                                        <AnnouncementCard {...item} />
+                                        <AnnouncementCard {...item} onMarkRead={markAsRead} onReply={addReply} />
                                     </li>
                                 ))}
                             </ul>
