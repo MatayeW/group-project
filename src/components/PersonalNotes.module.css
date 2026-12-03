@@ -226,8 +226,13 @@
 /* ---------- Saved notes ---------- */
 
 .list {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 20px 22px 28px;
     list-style: none;
     display: grid;
+    align-content: start;
     gap: 14px;
 }
 
@@ -313,6 +318,9 @@
 }
 
 .empty {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
     padding-top: 60px;
     text-align: center;
     color: var(--muted);
