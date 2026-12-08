@@ -30,11 +30,11 @@ function App() {
 					<Route path='/learning' element={<LearnerNotesPage />} />
 
 					{/* Mentor routes */}
-					<Route path='/mentor-announcement' element={<MentorAnnouncementPage />} />
+					<Route path='/mentor-announcements' element={<MentorAnnouncementPage />} />
 					<Route path='/mentor-code-env' element={<MentorCodeEnvironmentPage />} />
 					<Route path='/mentor' element={<MentorHomePage />} />
 					<Route path='/mentor-live-session' element={<MentorLiveSessionPage />} />
-					<Route path='/mentor-notes' element={<MentorNotesPage />} />
+					<Route path='/mentor-learning' element={<MentorNotesPage />} />
 				</Routes>
 			</BrowserRouter>
   		</>

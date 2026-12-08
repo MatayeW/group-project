@@ -13,6 +13,8 @@ const TopBar = ({
     unreadCount = 0,
     theme,
     onToggleTheme,
+    announcementsPath = "/announcements",
+    children,
 }) => {
     const searchRef = useRef(null);
     useEffect(() => {
@@ -61,7 +63,7 @@ const TopBar = ({
                 </button>
 
                 <Link
-                    to="/announcements"
+                    to={announcementsPath}
                     className={styles.iconButton}
                     aria-label={`Announcements, ${unreadCount} unread`}
                 >
@@ -72,6 +74,9 @@ const TopBar = ({
                         </span>
                     )}
                 </Link>
+
+                {children}
+
             </div>
         </header>
     );
