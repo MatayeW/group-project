@@ -1,0 +1,471 @@
+/* Styles for the learner home page sections.
+   Colours come from the shared theme (styles/theme.module.css), applied on the page wrapper,
+   so light and dark mode work the same way as on the Learning and Announcements pages. */
+
+/* ---------- Shared pieces ---------- */
+
+.panel {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+}
+
+.panelHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.panelHead h2 {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.panelHead p {
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.eyebrow {
+    color: var(--muted);
+    font-family: "DM Mono", ui-monospace, Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.num {
+    font-variant-numeric: tabular-nums;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+/* 4px progress bar */
+.track {
+    height: 4px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--chip-bg);
+}
+
+.fill {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent);
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 1px 7px;
+    border-radius: 5px;
+    color: var(--chip-text);
+    background: var(--chip-bg);
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.tagAccent {
+    color: var(--accent-text);
+    background: var(--accent-soft);
+}
+
+.tagStreak {
+    border: 1px solid var(--streak-border);
+    color: var(--streak-text);
+    background: var(--streak-bg);
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.primary {
+    color: var(--primary-text);
+    background: var(--primary-bg);
+}
+
+.primary:hover {
+    background: var(--primary-hover);
+}
+
+.secondary {
+    border-color: var(--control-border);
+    color: var(--heading);
+    background: var(--control-bg);
+}
+
+.secondary:hover {
+    border-color: var(--control-hover-border);
+    color: var(--control-hover-text);
+}
+
+.small {
+    padding: 3px 10px;
+    font-size: 12px;
+}
+
+.button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+    --hero-bg: #1b1a2e;
+    padding: 28px 32px;
+    border-radius: 12px;
+    color: #f0eef7;
+    background: var(--hero-bg);
+}
+
+[data-theme="dark"] .hero {
+    --hero-bg: var(--surface-alt);
+}
+
+.hero .eyebrow {
+    color: #a79cff;
+}
+
+/* two classes, so it wins over the theme's ".theme h1" heading colour */
+.hero .heroTitle {
+    margin-top: 8px;
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.hero p {
+    margin-top: 8px;
+    max-width: 60ch;
+    color: #c4c1d6;
+}
+
+.heroPills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.heroPill {
+    display: inline-flex;
+    gap: 6px;
+    padding: 4px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ---------- Latest announcement ---------- */
+
+.announcement {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px;
+}
+
+.announcement h2 {
+    margin-top: 6px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.announcementBody {
+    margin-top: 4px;
+    max-width: 65ch;
+    color: var(--copy);
+}
+
+/* ---------- Stats ---------- */
+
+.stats {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 16px;
+}
+
+.stat {
+    padding: 16px;
+}
+
+.statRow {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--muted);
+}
+
+.statValue {
+    margin-top: 4px;
+    color: var(--heading);
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.statValue small {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.timeStats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding: 16px;
+}
+
+.timeStats .statValue {
+    margin-top: 2px;
+    font-size: 20px;
+}
+
+/* ---------- Year questions accordion ---------- */
+
+.concept + .concept {
+    border-top: 1px solid var(--line-soft);
+}
+
+.conceptToggle {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 150px 1fr 90px 16px;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 20px;
+    border: 0;
+    color: var(--heading);
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.conceptToggle:hover {
+    background: var(--surface-alt);
+}
+
+.conceptToggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+}
+
+.conceptName {
+    font-weight: 700;
+}
+
+.conceptCount {
+    color: var(--muted);
+    text-align: right;
+}
+
+.chevron {
+    color: var(--muted);
+    transition: transform 0.15s;
+}
+
+.open .chevron {
+    transform: rotate(180deg);
+}
+
+.questionList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 0 20px 14px;
+}
+
+.question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: var(--heading);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.question:hover {
+    background: var(--surface-alt);
+}
+
+.question:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+}
+
+.questionTitle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.questionDone {
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.tick {
+    color: var(--accent);
+    flex: none;
+}
+
+.empty {
+    padding: 28px 18px;
+    color: var(--muted);
+    text-align: center;
+}
+
+/* ---------- Homework ---------- */
+
+.homeworkList {
+    list-style: none;
+}
+
+.homeworkList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 20px;
+}
+
+.homeworkList li + li {
+    border-top: 1px solid var(--line-soft);
+}
+
+.homeworkDone {
+    color: var(--muted);
+    text-decoration: line-through;
+}
+
+.homeworkNote {
+    padding: 12px 20px;
+    border-top: 1px solid var(--line-soft);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* ---------- HackerEarth ---------- */
+
+.hackerEarth {
+    padding: 20px;
+}
+
+.hackerEarthHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.hackerEarthHead h2 {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.unlock {
+    position: relative;
+    margin-top: 20px;
+}
+
+.marker {
+    position: absolute;
+    top: -7px;
+    width: 2px;
+    height: 18px;
+    background: var(--heading);
+}
+
+.markerLabel {
+    position: absolute;
+    top: 14px;
+    transform: translateX(-50%);
+    color: var(--heading);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.unlockCopy {
+    margin-top: 32px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1080px) {
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stats > :first-child {
+        grid-column: 1 / -1;
+    }
+
+    .timeStats {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero {
+        padding: 20px;
+    }
+
+    .hero .heroTitle {
+        font-size: 28px;
+    }
+
+    .conceptToggle {
+        grid-template-columns: 1fr auto 16px;
+    }
+
+    .conceptToggle .track {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .chevron {
+        transition: none;
+    }
+}

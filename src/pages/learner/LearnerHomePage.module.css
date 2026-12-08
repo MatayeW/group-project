@@ -1,0 +1,48 @@
+/* Colours, fonts and the light / dark switch come from the shared theme
+   (styles/theme.module.css), the same one the Learning page uses. */
+
+/* the whole page area to the right of the Navbar */
+.page {
+    composes: theme from "../../styles/theme.module.css";
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    width: 100%;
+    max-width: 1152px;
+    margin: 0 auto;
+    padding: 32px 24px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* year questions on the left, homework and HackerEarth on the right */
+.columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 24px;
+    align-items: start;
+}
+
+.side {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+@media (max-width: 1080px) {
+    .columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .main {
+        padding: 24px 14px 32px;
+    }
+}
