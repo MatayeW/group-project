@@ -1,0 +1,313 @@
+/* Styles only the mentor home page uses. Panels, hero, stats, tags, buttons and
+   progress bars come from ../learnerHome/learnerHome.module.css, so both home pages match. */
+
+/* ---------- Learners table ---------- */
+
+.tableWrap {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.table th {
+    padding: 10px 12px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.table th:first-child,
+.table td:first-child {
+    padding-left: 20px;
+}
+
+.table th:last-child,
+.table td:last-child {
+    padding-right: 20px;
+}
+
+.table td {
+    padding: 12px;
+    white-space: nowrap;
+    border-top: 1px solid var(--line-soft);
+    color: var(--text);
+    vertical-align: middle;
+}
+
+.row {
+    cursor: pointer;
+}
+
+.row:hover td,
+.rowOpen td {
+    background: var(--surface-alt);
+}
+
+.row:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+}
+
+.rank {
+    width: 32px;
+    color: var(--muted);
+    font-weight: 800;
+}
+
+.learner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.learnerName {
+    display: block;
+    white-space: nowrap;
+    color: var(--heading);
+    font-weight: 700;
+}
+
+.learnerMeta {
+    display: block;
+    white-space: nowrap;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* initials with an online / offline dot */
+.avatar {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    color: var(--primary-text);
+    background: var(--primary-bg);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.dot {
+    position: absolute;
+    right: -1px;
+    bottom: -1px;
+    width: 10px;
+    height: 10px;
+    border: 2px solid var(--surface);
+    border-radius: 999px;
+    background: var(--muted);
+}
+
+.dotOnline {
+    background: #4caf7d;
+}
+
+.progressCell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 140px;
+}
+
+.progressCell > :first-child {
+    flex: 1;
+}
+
+.progressValue {
+    width: 36px;
+    color: var(--heading);
+    font-weight: 700;
+    text-align: right;
+}
+
+.newWork {
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--heading);
+    font-weight: 600;
+}
+
+.newWork::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--accent);
+}
+
+.helpTag {
+    border: 1px solid var(--streak-border);
+    color: var(--streak-text);
+    background: var(--streak-bg);
+}
+
+.chevron {
+    color: var(--muted);
+    transition: transform 0.15s;
+}
+
+.rowOpen .chevron {
+    transform: rotate(180deg);
+}
+
+/* ---------- Learner detail (opens under a row) ---------- */
+
+.detailCell {
+    padding: 0 !important;
+    background: var(--surface-alt);
+}
+
+.detail {
+    white-space: normal;
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 24px;
+    padding: 4px 20px 20px 64px;
+}
+
+.detail > * {
+    min-width: 0;
+}
+
+.detail h3 {
+    margin-bottom: 10px;
+    color: var(--heading);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.conceptRow {
+    display: grid;
+    grid-template-columns: 130px 1fr 52px;
+    align-items: center;
+    gap: 10px;
+    padding: 3px 0;
+    font-size: 12px;
+}
+
+.conceptRow > :first-child {
+    color: var(--copy);
+}
+
+.conceptRow > :last-child {
+    color: var(--muted);
+    text-align: right;
+}
+
+.facts {
+    display: grid;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.facts dt {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.facts dd {
+    margin: 2px 0 0;
+    color: var(--heading);
+    font-weight: 600;
+}
+
+.quote {
+    padding: 10px 12px;
+    border: 1px solid var(--streak-border);
+    border-radius: 8px;
+    color: var(--heading);
+    background: var(--streak-bg);
+}
+
+/* ---------- Needs attention ---------- */
+
+.alertList {
+    list-style: none;
+}
+
+.alert {
+    padding: 14px 20px;
+    border-left: 3px solid var(--streak-text);
+}
+
+.alert + .alert {
+    border-top: 1px solid var(--line-soft);
+}
+
+.alertHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.alertMessage {
+    margin: 6px 0 10px;
+    color: var(--copy);
+}
+
+/* ---------- Homework and concept bars ---------- */
+
+.barList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 20px 20px;
+}
+
+.barTop {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.barLabel {
+    color: var(--heading);
+    font-weight: 600;
+}
+
+.barValue {
+    color: var(--muted);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.barGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 40px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+    .barGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail {
+        grid-template-columns: 1fr;
+        padding-left: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .chevron {
+        transition: none;
+    }
+}

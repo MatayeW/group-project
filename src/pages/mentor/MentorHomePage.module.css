@@ -1,0 +1,47 @@
+/* Colours, fonts and the light / dark switch come from the shared theme
+   (styles/theme.module.css), the same one the learner pages use. */
+
+/* the whole page area to the right of the sidebar */
+.page {
+    composes: theme from "../../styles/theme.module.css";
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 32px 24px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* "Needs attention" and "This week's homework" side by side, above the learners table */
+.row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+/* "View learner" scrolls here; leave room for the sticky top bar */
+.tableAnchor {
+    scroll-margin-top: 80px;
+}
+
+@media (max-width: 1000px) {
+    .row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .main {
+        padding: 24px 14px 32px;
+    }
+}
