@@ -105,8 +105,11 @@ function getSavedTheme() {
   }
 }
 
-const CodeEditor = () => {
-  const [current, setCurrent] = useState(0);
+// startQuestionId: the id of the question to open first (from the link on the home page)
+const CodeEditor = ({ startQuestionId }) => {
+  const [current, setCurrent] = useState(() =>
+    Math.max(questions.findIndex((q) => q.id === startQuestionId), 0)
+  );
   const [codes, setCodes] = useState(questions.map((q) => q.starterCode));
   const [leftTab, setLeftTab] = useState("description");
   const [bottomTab, setBottomTab] = useState("tests");
