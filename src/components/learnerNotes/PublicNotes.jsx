@@ -1,4 +1,4 @@
-import ExpandableText from "./ExpandableText";
+import ExpandableText from "../ExpandableText";
 import styles from "./PublicNotes.module.css";
 import { formatNoteDate } from "../utils/dateFunctions";
 
