@@ -4,11 +4,11 @@ import {
     ACCEPTED_FILES,
     MAX_FILE_SIZE,
     extractText,
-} from "../utils/extractText";
-import ConfirmDialog from "./ConfirmDialog";
-import ExpandableText from "./ExpandableText";
+} from "../../utils/extractText";
+import ConfirmDialog from "../shared/ConfirmDialog";
+import ExpandableText from "../shared/ExpandableText";
 import styles from "./PersonalNotes.module.css";
-import { formatDay } from "../utils/dateFunctions";
+import { formatDay } from "../../utils/dateFunctions";
 
 const TOPICS = [
     "Integers", "Strings", "Arrays", "Booleans", "Arithmetic", "Bitwise",

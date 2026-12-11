@@ -1,15 +1,12 @@
 import { useId, useLayoutEffect, useRef, useState } from "react";
 import styles from "./ExpandableText.module.css";
 
-// A paragraph that is cut off after `lines` lines, with a "Read more" button, but only
-// when the text really is that long. Short text shows in full with no button.
 const ExpandableText = ({ text, lines = 3, className = "" }) => {
     const [expanded, setExpanded] = useState(false);
     const [canExpand, setCanExpand] = useState(false);
     const textRef = useRef(null);
     const textId = useId();
 
-    // while cut off, check whether the text is taller than the box it is cut to
     useLayoutEffect(() => {
         const element = textRef.current;
         if (!element || expanded) return;

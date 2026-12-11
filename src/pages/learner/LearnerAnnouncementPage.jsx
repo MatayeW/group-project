@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Navbar from "../../components/Navbar";
 import TopBar from "../../components/TopBar";
-import AnnouncementCard from "../../components/AnnouncementCard";
+import AnnouncementCard from "../../components/learnerAnnouncements/AnnouncementCard";
 import useAnnouncements from "../../hooks/useAnnouncements";
 import useTheme from "../../hooks/useTheme";
 import styles from "./LearnerAnnouncementPage.module.css";

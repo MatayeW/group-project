@@ -38,9 +38,13 @@
     --control-hover-text: #5d54b2;
 
     --primary-bg: #34315f;
-    --primary-hover: #443f7d;
+    --primary-hover: hsl(245, 33%, 37%);
     --primary-text: #ffffff;
     --error: #c94f70;
+    
+    --cta-bg: #181829;
+    --cta-hover: #2c2c47;
+    --cta-text: #ffffff;
 
     background: var(--page-bg);
     color: var(--text);
@@ -89,6 +93,10 @@
     --primary-hover: #b9b0ff;
     --primary-text: #242038;
     --error: #f06ba5;
+
+    --cta-bg: #a79cff;
+    --cta-hover: #b9b0ff;
+    --cta-text: #242038;
 }
 
 .theme h1,

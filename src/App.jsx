@@ -34,7 +34,7 @@ function App() {
 					<Route path='/mentor' element={<MentorHomePage />} />
 					<Route path='/mentor-homework' element={<MentorHomeworkPage />} />
 					<Route path='/mentor-live-session' element={<MentorLiveSessionPage />} />
-					<Route path='/mentor-notes' element={<MentorNotesPage />} />
+					<Route path='/mentor-learning' element={<MentorNotesPage />} />
 				</Routes>
 			</BrowserRouter>
   		</>
