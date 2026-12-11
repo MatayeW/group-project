@@ -1,7 +1,7 @@
 import { NavLink } from "react-router-dom";
 import {
     Home,
-    Code2,
+    ClipboardList,
     Video,
     BookOpen,
     Megaphone,
@@ -18,7 +18,7 @@ import { getInitials } from "../../utils/getInitials";
 // open / collapsed state as the learner Navbar, but links to the mentor routes in App.jsx.
 const NAV_ITEMS = [
     { id: "home", label: "Home", icon: Home, to: "/mentor", end: true },
-    { id: "code-env", label: "Code environment", icon: Code2, to: "/mentor-code-env" },
+    { id: "homework", label: "Homework", icon: ClipboardList, to: "/mentor-homework" },
     { id: "live-session", label: "Live sessions", icon: Video, to: "/mentor-live-session" },
     { id: "notes", label: "Learning", icon: BookOpen, to: "/mentor-notes" },
     { id: "announcements", label: "Announcements", icon: Megaphone, to: "/mentor-announcement" },

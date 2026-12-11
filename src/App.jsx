@@ -8,8 +8,8 @@ import LearnerNotesPage from './pages/learner/LearnerNotesPage'
 import LoginPage from './pages/LoginPage'
 import RegistrationPage from './pages/RegistrationPage'
 import MentorAnnouncementPage from './pages/mentor/MentorAnnouncementPage'
-import MentorCodeEnvironmentPage from './pages/mentor/MentorCodeEnvironmentPage'
 import MentorHomePage from './pages/mentor/MentorHomePage'
+import MentorHomeworkPage from './pages/mentor/MentorHomeworkPage'
 import MentorLiveSessionPage from './pages/mentor/MentorLiveSessionPage'
 import MentorNotesPage from './pages/mentor/MentorNotesPage'
 
@@ -31,8 +31,8 @@ function App() {
 
 					{/* Mentor routes */}
 					<Route path='/mentor-announcement' element={<MentorAnnouncementPage />} />
-					<Route path='/mentor-code-env' element={<MentorCodeEnvironmentPage />} />
 					<Route path='/mentor' element={<MentorHomePage />} />
+					<Route path='/mentor-homework' element={<MentorHomeworkPage />} />
 					<Route path='/mentor-live-session' element={<MentorLiveSessionPage />} />
 					<Route path='/mentor-notes' element={<MentorNotesPage />} />
 				</Routes>
