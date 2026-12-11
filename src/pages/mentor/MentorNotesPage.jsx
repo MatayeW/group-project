@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import MentorNavbar from "../../components/mentorNotes/MentorNavbar";
+import MentorNavbar from "../../components/mentor/MentorNavbar";
 import MentorNoteForm from "../../components/mentorNotes/MentorNoteForm";
 import MentorNoteCard from "../../components/mentorNotes/MentorNoteCard";
-import TopBar from "../../components/mentor/TopBar";
+import TopBar from "../../components/TopBar";
 import PageHeader from "../../components/shared/PageHeader";
 import ConfirmDialog from "../../components/shared/ConfirmDialog";
 import useMentorNotes from "../../hooks/useMentorNotes";

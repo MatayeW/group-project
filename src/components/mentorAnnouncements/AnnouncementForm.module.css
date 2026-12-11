@@ -1,0 +1,123 @@
+.card {
+    display: grid;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+}
+
+.heading {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.field {
+    display: grid;
+    gap: 6px;
+}
+
+.label {
+    color: var(--heading);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--control-border);
+    border-radius: 8px;
+    color: var(--text);
+    background: var(--control-bg);
+    font: inherit;
+    font-size: 13px;
+}
+
+.control::placeholder {
+    color: var(--muted);
+}
+
+.control:focus-visible,
+.submit:focus-visible,
+.pin input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.textarea {
+    min-height: 116px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* ---------- Send to ---------- */
+
+.sendTo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--text);
+    background: var(--surface-alt);
+    font-size: 13px;
+}
+
+.count {
+    color: var(--muted);
+    font-family: "DM Mono", ui-monospace, Consolas, monospace;
+    font-size: 12px;
+}
+
+/* ---------- Pin ---------- */
+
+.pin {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.pin input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--accent-strong);
+    cursor: pointer;
+}
+
+.pin label {
+    cursor: pointer;
+}
+
+/* ---------- Actions ---------- */
+
+.error {
+    color: var(--error);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.submit {
+    width: 100%;
+    height: 44px;
+    border: 0;
+    border-radius: 8px;
+    color: var(--cta-text);
+    background: var(--cta-bg);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background: var(--cta-hover);
+}
+
+.footnote {
+    color: var(--muted);
+    font-size: 12px;
+}

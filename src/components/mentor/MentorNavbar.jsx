@@ -20,8 +20,8 @@ const NAV_ITEMS = [
     { id: "home", label: "Home", icon: Home, to: "/mentor", end: true },
     { id: "code-env", label: "Code environment", icon: Code2, to: "/mentor-code-env" },
     { id: "live-session", label: "Live sessions", icon: Video, to: "/mentor-live-session" },
-    { id: "notes", label: "Learning", icon: BookOpen, to: "/mentor-notes" },
-    { id: "announcements", label: "Announcements", icon: Megaphone, to: "/mentor-announcement" },
+    { id: "notes", label: "Learning", icon: BookOpen, to: "/mentor-learning" },
+    { id: "announcements", label: "Announcements", icon: Megaphone, to: "/mentor-announcements" },
 ];
 
 const MentorNavbar = ({ user = MENTOR_USER, homework, alertCount = 0 }) => {
