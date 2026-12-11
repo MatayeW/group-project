@@ -1,6 +1,6 @@
 import { useId, useState } from "react";
 import { Check, MessageSquare, Send } from "lucide-react";
-import ExpandableText from "../ExpandableText";
+import ExpandableText from "../shared/ExpandableText";
 import styles from "./AnnouncementCard.module.css";
 import { formatPosted } from "../../utils/dateFunctions";
 import { getInitials } from "../../utils/getInitials";

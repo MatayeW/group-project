@@ -1,6 +1,6 @@
-import ExpandableText from "../ExpandableText";
+import ExpandableText from "../shared/ExpandableText";
 import styles from "./PublicNotes.module.css";
-import { formatNoteDate } from "../utils/dateFunctions";
+import { formatNoteDate } from "../../utils/dateFunctions";
 
 const PublicNotes = ({ title, label, from, date, time, message, attachment }) => {
     return (

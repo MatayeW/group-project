@@ -1,9 +1,9 @@
 import { useState } from "react";
 import Navbar from "../../components/Navbar";
 import TopBar from "../../components/TopBar";
-import PageHeader from "../../components/learnerNotes/PageHeader";
+import PageHeader from "../../components/shared/PageHeader";
 import PersonalNotes from "../../components/learnerNotes/PersonalNotes";
-import PublicNotes from "../../components/PublicNotes";
+import PublicNotes from "../../components/learnerNotes/PublicNotes";
 import usePersonalNotes from "../../hooks/usePersonalNotes";
 import useAnnouncements from "../../hooks/useAnnouncements";
 import useTheme from "../../hooks/useTheme";

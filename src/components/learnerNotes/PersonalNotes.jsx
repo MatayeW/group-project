@@ -5,8 +5,8 @@ import {
     MAX_FILE_SIZE,
     extractText,
 } from "../../utils/extractText";
-import ConfirmDialog from "./ConfirmDialog";
-import ExpandableText from "../ExpandableText";
+import ConfirmDialog from "../shared/ConfirmDialog";
+import ExpandableText from "../shared/ExpandableText";
 import styles from "./PersonalNotes.module.css";
 import { formatDay } from "../../utils/dateFunctions";
 
