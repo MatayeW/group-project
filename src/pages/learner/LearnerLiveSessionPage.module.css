@@ -66,6 +66,15 @@
     font-size: 13px;
 }
 
+/* Height fix: the Live sessions content must grow with its content (flex-basis auto, no 100vh
+   minimum). Otherwise this page stops after one screen height, and when you scroll down the
+   dark background ends and the white page shows behind the rest of the content.
+   ".page > :last-child" is the Live sessions content, the last thing inside .page. */
+.page > :last-child {
+    flex: 1 0 auto;
+    min-height: 0;
+}
+
 /* The Live sessions content (components/LiveSessions.module.css) keeps its own colour names.
    This gives those names dark values when dark mode is on. It lives here, in the page file,
    so the whole page changes together with the top bar and the Navbar.
