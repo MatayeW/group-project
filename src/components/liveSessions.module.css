@@ -2,25 +2,22 @@
 
 /* ---------- root wrapper: variables + scoped resets (replaces index.css) ---------- */
 .app {
-  --bg: #f7f7fb;
-  --surface: #ffffff;
-  --ink: #19192d;
-  --muted: #6a6880;
-  --line: #e5e4ed;
-  --subtle: #f0eff6;
-  --accent: #7c6ee6;
-  --accent-soft: #eeebfd;
-  --accent-line: #d2cbf8;
-  --pass: #6d61d7;
-  --fail: #c94f70;
-  --amber-soft: #fbf0d9;
-  --amber-line: #f0d49b;
+  /* the colours come from the page around it (LearnerLiveSessionPage.module.css),
+     so this follows the light / dark switch like every other page.
+     These lines only give this component's older names to the shared colours. */
+  --bg: var(--page-bg);
+  --ink: var(--heading);
+  --subtle: var(--surface-alt);
+  --accent-line: var(--accent-border);
+  --pass: var(--accent-text);
+  --amber-soft: var(--streak-bg);
+  --amber-line: var(--streak-border);
 
   /* in the app's flex row this takes exactly the space left beside the sidebar;
      in a normal block parent it simply fills the width */
-  flex: 1 1 0;
+  flex: 1 0 auto;
   min-width: 0;
-  min-height: 100vh;
+  min-height: 0;
   font-family: "Manrope", sans-serif;
   font-size: 13px;
   color: var(--ink);
@@ -106,6 +103,12 @@
   height: 8px;
   border-radius: 50%;
   background: var(--accent);
+}
+
+.noMatch {
+  padding: 12px;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 /* ---------- page ---------- */

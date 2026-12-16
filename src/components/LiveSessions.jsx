@@ -86,7 +86,7 @@ function captureConsole(code) {
   return lines;
 }
 
-function LiveSessions() {
+function LiveSessions({ search = "" }) {
   // every problem keeps its own code, clock, test results and status
   const [problems, setProblems] = useState(
     liveProblems.map((p) => ({
@@ -120,6 +120,12 @@ function LiveSessions() {
   }, []);
 
   const problem = problems.find((p) => p.id === selectedId);
+
+  // the top bar's search box filters the list of received problems
+  const searchText = search.trim().toLowerCase();
+  const shownProblems = problems.filter(
+    (p) => !searchText || (p.title + " " + p.from).toLowerCase().includes(searchText)
+  );
   const isSubmitted = problem.status === "Submitted";
   const activeTest = problem.tests[activeCase];
   const activeResult = problem.testResults
@@ -205,7 +211,10 @@ function LiveSessions() {
                   </button>
                 </div>
                 <ul className={styles.inboxList}>
-                  {problems.map((p) => (
+                  {shownProblems.length === 0 && (
+                    <li className={styles.noMatch}>No problems match your search.</li>
+                  )}
+                  {shownProblems.map((p) => (
                     <li key={p.id}>
                       <button
                         className={`${styles.inboxItem} ${
@@ -240,7 +249,7 @@ function LiveSessions() {
                 >
                   ›
                 </button>
-                {problems.map((p, i) => (
+                {shownProblems.map((p) => (
                   <button
                     key={p.id}
                     className={`${styles.railItem} ${
@@ -249,7 +258,7 @@ function LiveSessions() {
                     onClick={() => selectProblem(p.id)}
                     title={p.title}
                   >
-                    {p.status === "Submitted" ? "✓" : i + 1}
+                    {p.status === "Submitted" ? "✓" : problems.indexOf(p) + 1}
                   </button>
                 ))}
               </div>
